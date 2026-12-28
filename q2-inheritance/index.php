@@ -7,7 +7,7 @@ require_once __DIR__ . '/FoodItem.php';
 require_once __DIR__ . '/SmartPhone.php';
 
 $rice = new FoodItem('Jasmine Rice 5kg', 120, 'FD-001', '2027-12-31');
-$milk = new FoodItem('Fresh Milk 1L', 25, 'FD-002', '2027-08-31');
+$milk = new FoodItem('Fresh Milk 1L', 25, 'FD-002', '2026-01-15');
 $kettle = new ElectronicItem('Electric Kettle', 180, 'EL-001', 12);
 $phone = new SmartPhone('iPhone 15', 8000, 'PH-001', 24, 256);
 
