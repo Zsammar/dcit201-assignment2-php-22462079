@@ -11,7 +11,7 @@ function checkout(PaymentMethod $method, float $amount): string
   $fee = $method->getFee($amount);
 
   return sprintf(
-      'Amount: GHS %.2f | Mthod: %s | Fee: GHS %.2f  | Total: GHS %.2f',
+      'Amount: GHS %.2f | Method: %s | Fee: GHS %.2f  | Total: GHS %.2f',
       $amount,
       $method->getName(),
       $fee,

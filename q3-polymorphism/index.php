@@ -24,10 +24,10 @@ foreach ($methods as $method) {
   $totalFees += $method->getFee($amount);
 }
 
-printf("\n=== TOTAL FEES: GHS %.2f\n", $totalFees);
+printf("\n Total Fees: GHS %.2f\n", $totalFees);
 
-echo "\n ===CASES THAT SHOULD FAIL ===\n";
-foreach (['12345', '1234567', '02412345678'] as $badPhone) {
+echo "\n === Cases That Should Fail ===\n";
+foreach (['12345', '1241234567', '02412345678'] as $badPhone) {
   try {
     new MobileMoney(Network::Telecel, $badPhone);
   } catch (InvalidArgumentException $e) {
