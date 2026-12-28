@@ -36,7 +36,7 @@ class StudentRecord {
         || $score < 0 || $score > 100 || isset($this->scores[$courseCode])) {
       return false;
       }
-      $this->score[$courseCode] = $score;
+      $this->scores[$courseCode] = $score;
       return true;
   }
 

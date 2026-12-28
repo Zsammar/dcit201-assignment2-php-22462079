@@ -15,9 +15,9 @@ function result(bool $ok): string
 }
 
 echo "\n=== VALID SCORES ===\n";
-echo 'DCIT201, 85: ' . result($record->addScore('DCIT 201', 85)) . "\n";
-echo 'MATH121, 85: ' . result($record->addScore('MATH 121', 85)) . "\n";
-echo 'UGRC150, 85: ' . result($record->addScore('UGRC 150', 85)) . "\n";
+echo 'DCIT 201, 85: ' . result($record->addScore('DCIT 201', 85)) . "\n";
+echo 'MATH 121, 72: ' . result($record->addScore('MATH 121', 72)) . "\n";
+echo 'UGRC 150, 66: ' . result($record->addScore('UGRC 150', 66)) . "\n";
 
 echo "\n=== CASES THAT SHOULD FAIL === \n";
 echo 'Score above 100: ' . result($record->addScore('DCIT 203', 105)) . "\n";
@@ -38,7 +38,7 @@ echo "\n=== PROTECTION ===\n";
 try {
     new StudentRecord('1234', 'Kofi');
 } catch (InvalidArgumentException $e) {
-    echo "Inorrect ID: {$e->getMessage()}\n";
+    echo "Incorrect ID: {$e->getMessage()}\n";
 }
 try {
   $record->setName('   ');
@@ -48,7 +48,7 @@ try {
 try {
     echo count($record->scores);
 } catch (Error $e) {
-    echo "Reading \$Scores: {$e->getMessage()}\n";
+    echo "Reading \$scores: {$e->getMessage()}\n";
 }
 try {
   $record->studentId = '22462079';
