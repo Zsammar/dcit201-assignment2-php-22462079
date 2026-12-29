@@ -148,4 +148,4 @@ There are no rows to export
 
 ## USE OF AI TOOLS ##
 
-I used ChatGpt to explain some of the assignment requirements and explain some of Java concepts(polymorphism) needed in the assignment.
+I used ChatGpt to explain some of the assignment requirements and explain some of PHP concepts(polymorphism) needed in the assignment.
