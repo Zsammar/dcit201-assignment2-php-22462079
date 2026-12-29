@@ -138,7 +138,7 @@ There are no rows to export
 
 ## In your README Answers For Question 4 ##
 
-**why `export()` is final and `formatHeader()` and `formatRow()` are abstract:** `export()` is final because the order of the steps (header, rows, footer) must be the same for every exporter, so no subclass may change it. However, `formatHeader()` and `formatRow()` are abstract because their formatting differs, so each subclass is forced to write its own.
+**why `export()` is final and `formatHeader()` and `formatRow()` are abstract** `export()` is final because the order of the steps (header, rows, footer) must be the same for every exporter, so no subclass may change it. However, `formatHeader()` and `formatRow()` are abstract because their formatting differs, so each subclass is forced to write its own.
 
 **Roles of interface, abstract class and trait:**
 - The interface `Exportable` is the contract: what an exporter can do. `saveReport()` depends only on this.
