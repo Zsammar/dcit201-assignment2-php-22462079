@@ -144,3 +144,8 @@ There are no rows to export
 - The interface `Exportable` is the contract: what an exporter can do. `saveReport()` depends only on this.
 - The abstract class `ReportExporter` holds the shared data and steps, and leaves the format-specific parts to subclasses. It cannot be instantiated.
 - The trait `Timestampable` is a reusable method (`stamp()`) that any class can include, without needing inheritance.
+
+
+## USE OF AI TOOLS ##
+
+I used ChatGpt to explain some of the assignment requirements and explain some of Java concepts(polymorphism) needed in the assignment.
